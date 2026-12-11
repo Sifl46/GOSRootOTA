@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/Sifl46/GOSRootOTA/releases/download/2026120600/bluejay-2026120600-rootless-f81a9c0.zip",
-    "location_csig": "https://github.com/Sifl46/GOSRootOTA/releases/download/2026120600/bluejay-2026120600-rootless-f81a9c0.zip.csig"
+    "location_ota": "https://github.com/Sifl46/GOSRootOTA/releases/download/2026121000/bluejay-2026121000-rootless-f81a9c0.zip",
+    "location_csig": "https://github.com/Sifl46/GOSRootOTA/releases/download/2026121000/bluejay-2026121000-rootless-f81a9c0.zip.csig"
   }
 }
