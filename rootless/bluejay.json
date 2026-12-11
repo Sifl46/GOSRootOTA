@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/pixincreate/PixeneOS/releases/download/2026070500/bluejay-2026070500-rootless-ed92bc4.zip",
-    "location_csig": "https://github.com/pixincreate/PixeneOS/releases/download/2026070500/bluejay-2026070500-rootless-ed92bc4.zip.csig"
+    "location_ota": "https://github.com/Sifl46/GOSRootOTA/releases/download/2026120600/bluejay-2026120600-rootless-f81a9c0.zip",
+    "location_csig": "https://github.com/Sifl46/GOSRootOTA/releases/download/2026120600/bluejay-2026120600-rootless-f81a9c0.zip.csig"
   }
 }
