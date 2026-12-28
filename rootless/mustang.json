@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/Sifl46/GOSRootOTA/releases/download/2026121600/mustang-2026121600-rootless-7593286.zip",
-    "location_csig": "https://github.com/Sifl46/GOSRootOTA/releases/download/2026121600/mustang-2026121600-rootless-7593286.zip.csig"
+    "location_ota": "https://github.com/Sifl46/GOSRootOTA/releases/download/2026122600/mustang-2026122600-rootless-7593286.zip",
+    "location_csig": "https://github.com/Sifl46/GOSRootOTA/releases/download/2026122600/mustang-2026122600-rootless-7593286.zip.csig"
   }
 }
